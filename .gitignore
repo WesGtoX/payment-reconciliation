@@ -1,1 +1,4 @@
 __pycache__/
+
+# Local implementation memory, never commit (see memory-doc skill)
+.github/docs/agents/implementation/
